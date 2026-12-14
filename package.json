@@ -6,8 +6,8 @@
     "lint": "prettier --ignore-path .gitignore --ignore-unknown --check '**/*.{js,jsx,ts,tsx,json,html,css,less,sass,scss,yml,yaml}'"
   },
   "devDependencies": {
-    "prettier": "^2.8.8",
-    "sass": "^1.57.1"
+    "prettier": "^3.10.2",
+    "sass": "^1.109.0"
   },
   "packageManager": "yarn@4.12.0"
 }
